@@ -1,5 +1,5 @@
 {
-  "last_refresh": "2026-12-21T09:26:06",
+  "last_refresh": "2026-12-22T09:23:09",
   "total_jobs": 0,
   "open_jobs": 0,
   "archived": 5,
@@ -8,36 +8,36 @@
       "name": "APSC",
       "ok": false,
       "note": "URLError",
-      "consecutive_failures": 150,
-      "checked": "2026-12-21"
+      "consecutive_failures": 151,
+      "checked": "2026-12-22"
     },
     "dee": {
       "name": "DEE Assam",
       "ok": true,
       "note": "HTTP 200",
       "consecutive_failures": 0,
-      "checked": "2026-12-21"
+      "checked": "2026-12-22"
     },
     "apgcl": {
       "name": "APGCL/AEGCL",
       "ok": true,
       "note": "HTTP 200",
       "consecutive_failures": 0,
-      "checked": "2026-12-21"
+      "checked": "2026-12-22"
     },
     "slprb": {
       "name": "Assam Police",
       "ok": false,
       "note": "URLError",
-      "consecutive_failures": 150,
-      "checked": "2026-12-21"
+      "consecutive_failures": 151,
+      "checked": "2026-12-22"
     },
     "nfr": {
       "name": "NF Railway",
       "ok": false,
       "note": "URLError",
-      "consecutive_failures": 38,
-      "checked": "2026-12-21"
+      "consecutive_failures": 39,
+      "checked": "2026-12-22"
     }
   }
 }
